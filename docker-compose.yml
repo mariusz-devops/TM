@@ -1,0 +1,7 @@
+services:
+  android-tools:
+    build: .
+    container_name: lab02_tools
+    volumes:
+      - ./:/workspace
+    tty: true
